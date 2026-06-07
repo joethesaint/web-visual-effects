@@ -1,0 +1,14 @@
+body {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 2em;
+}
+
+canvas {
+    background-color: #000;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
